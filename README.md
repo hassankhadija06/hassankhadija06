@@ -5,7 +5,7 @@
 # SYEDA KHADIJA HASSAN
 
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=F2A477&center=true&vCenter=true&width=600&lines=software+engineering+student;python+%2B+machine+learning;building+things+that+actually+run" alt="typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=F2A477&center=true&vCenter=true&width=600&lines=software+engineering+student;python+%2B+machine+learning;learning+by+building" alt="Typing SVG"/>
 </a>
 
 <sub>BS Software Engineering · UAJK · Muzaffarabad, AJK</sub>
@@ -67,13 +67,12 @@
       <a href="https://github.com/hassankhadija06/Semester-01-Labs/blob/main/OpenEnded_Lab.cpp"><font color="#7EE787"><b>View file →</b></font></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 Personal Website</h3>
-      Hand-written HTML, CSS and JavaScript, built to learn the basics properly.<br/><br/>
-      <img src="https://img.shields.io/badge/HTML-EF9273?style=flat-square&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CSS-245448?style=flat-square&logo=css&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-F2A477?style=flat-square&logo=javascript&logoColor=18382F"/>
+      <h3>🚗 AutoWorth</h3>
+      A Python car price predictor built using multiple linear regression.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-245448?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Multiple%20Linear%20Regression-F2A477?style=flat-square&logo=scikitlearn&logoColor=18382F"/>
       <br/><br/>
-      <a href="https://github.com/hassankhadija06/hassankhadija06.github.io"><font color="#7EE787"><b>View site →</b></font></a>
+      <a href="https://github.com/hassankhadija06/Auto-Worth-Lab07"><font color="#7EE787"><b>View repo →</b></font></a>
     </td>
   </tr>
 </table>
@@ -98,7 +97,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-245448?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C%2B%2B-382F48?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F2A477?style=for-the-badge&logo=javascript&logoColor=18382F"/>
+  <img src="https://img.shields.io/badge/JavaScript-F2A477?style=for-the-badge&logo=javascript&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-173F35?style=for-the-badge&logo=sqlite&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-245448?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-382F48?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -112,12 +111,12 @@
 <h2 align="center"><font color="#F2A477">04 / GROWTH</font></h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hassankhadija06&show_icons=true&theme=dark&hide_border=true&title_color=F2A477&icon_color=7EE787&text_color=D8E5D2&bg_color=173F35&rank_icon=github" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassankhadija06&layout=compact&theme=dark&hide_border=true&title_color=F2A477&text_color=D8E5D2&bg_color=173F35&langs_count=6" height="165" alt="Top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=hassankhadija06&show_icons=true&theme=dark&hide_border=true&title_color=F2A477&icon_color=7EE787&text_color=D8E5D2&bg_color=173F35"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassankhadija06&layout=compact&theme=dark&hide_border=true&title_color=F2A477&text_color=D8E5D2&bg_color=173F35&langs_count=6"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hassankhadija06&theme=dark&hide_border=true&background=173F35&ring=F2A477&fire=EF9273&currStreakLabel=7EE787&sideLabels=D8E5D2&dates=A8D5A2" alt="GitHub streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hassankhadija06&theme=dark&hide_border=true&background=173F35&ring=F2A477&fire=EF9273&currStreakLabel=7EE787&sideLabels=D8E5D2&dates=D8E5D2"/>
 </p>
 
 ---
