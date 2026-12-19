@@ -31,7 +31,7 @@
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,sql,html,css,git,jupyter,numpy,pandas,opencv&theme=dark" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,git,opencv&theme=dark" alt="skills"/>
 </p>
 
 ---
